@@ -20,32 +20,41 @@
 
   <div class="card">
     <h1 class="title">Zásady ochrany súkromia – Rybárske revíry</h1>
-    <p class="meta">Posledná aktualizácia: 24. augusta 2026</p>
+    <p class="meta">Posledná aktualizácia: 1. septembra 2026</p>
 
-    <p>Aplikácia Rybárske revíry ("aplikácia") rešpektuje vaše súkromie. Tento dokument vysvetľuje, aké údaje aplikácia používa a ako.</p>
+    <p>Aplikácia Rybárske revíry ("aplikácia") rešpektuje vaše súkromie. Tento dokument vysvetľuje, aké údaje aplikácia používa a ako. Prevádzkovateľ: Alexander Somogyi, kontakt <strong>alexander.somogyi@gmail.com</strong>.</p>
 
     <h2>Aké údaje aplikácia používa</h2>
-    <p><strong>Poloha.</strong> Ak jej to povolíte, aplikácia použije polohu vášho zariadenia na to, aby vám ukázala najbližší rybársky revír a vzdialenosť k jednotlivým vodám a obchodom. Poloha sa spracúva <strong>výhradne na vašom zariadení</strong> a nikdy sa neodosiela na žiadny server ani tretej strane.</p>
-    <p><strong>Obľúbené položky.</strong> Vody, ktoré si označíte hviezdičkou, sa ukladajú lokálne vo vašom zariadení (a voliteľne cez iCloud, ak je táto funkcia dostupná a povolená vaším Apple ID, výhradne na synchronizáciu medzi vašimi vlastnými zariadeniami).</p>
-    <p><strong>Nákupy v aplikácii.</strong> Ak si predplatíte rozšírenie Rybárske revíry Plus (ročné automaticky obnoviteľné predplatné), nákup spracúva výhradne Apple prostredníctvom App Store. Aplikácia nezískava ani neukladá žiadne platobné údaje.</p>
-    <p><strong>Nahlásenie revíru.</strong> Ak použijete funkciu "Nahlásiť revír", vyplnené údaje (názov, poloha, popis a voliteľne váš e-mail) sa odošlú prostredníctvom e-mailu priamo vám ako prevádzkovateľovi aplikácie. Tieto údaje neprechádzajú žiadnym serverom aplikácie – posielajú sa cez štandardný e-mailový systém vášho zariadenia.</p>
+    <p><strong>Poloha.</strong> Ak jej to povolíte, aplikácia použije polohu vášho zariadenia na to, aby vám ukázala najbližší rybársky revír a vzdialenosť k vodám a obchodom. Tento výpočet prebieha na zariadení.</p>
+    <p>Ak pri zdieľaní úlovku dobrovoľne zvolíte „Použiť moju polohu“, súradnice sa odošlú spolu s príspevkom do verejnej databázy iCloud (CloudKit). Polohu k úlovku nemusíte pridávať.</p>
+    <p><strong>Obľúbené položky.</strong> Vody označené hviezdičkou sa ukladajú na zariadení. Ak máte zapnutý iCloud, môžu sa synchronizovať medzi vašimi zariadeniami cez iCloud Key-Value Store. Neslúžia na marketing ani sa nezdieľajú s inými používateľmi.</p>
+    <p><strong>Prihlásenie (voliteľné).</strong> Môžete sa prihlásiť cez Sign in with Apple, Google alebo e-mail a heslo (Firebase Authentication). Prihlásenie slúži na profil, rebríček a priradenie úlovkov a tipov k účtu. Apple môže poskytnúť meno (ak ho zdieľate). Google poskytne identifikátor účtu a e-mail podľa nastavení Google. Pri e-mailovom účte spracúva prihlásenie Firebase (Google LLC).</p>
+    <p><strong>Profil, úlovky a tipy.</strong> Verejná CloudKit databáza (Apple iCloud, kontajner iCloud.com.rybarskereviry.app) môže obsahovať zobrazované meno, počet úlovkov, texty tipov k revírom, fotografie úlovkov, prezývku, názov miesta, voliteľný popis, druh ryby, váhu, dĺžku a voliteľné súradnice. Tieto údaje sú viditeľné ostatným používateľom aplikácie. Nevhodný obsah môžete nahlásiť v aplikácii.</p>
+    <p><strong>Nákupy v aplikácii.</strong> Predplatné Rybárske revíry Plus spracúva Apple cez App Store. Aplikácia nezískava platobné údaje.</p>
+    <p><strong>Počasie.</strong> Aktuálne počasie pri revíri načítava Apple WeatherKit podľa súradníc vody, nie podľa priebežného sledovania vašej polohy.</p>
+    <p><strong>Nahlásenie revíru.</strong> Údaje z formulára (názov, poloha, popis, voliteľne e-mail) odošlete e-mailom z vášho zariadenia prevádzkovateľovi. Neprechádzajú vlastným serverom aplikácie.</p>
+    <p><strong>Mapa.</strong> Mapové podklady poskytuje Apple (MapKit).</p>
 
     <h2>Čo aplikácia nerobí</h2>
     <ul>
-      <li>Neobsahuje žiadny vlastný server ani databázu, ktorá by zbierala vaše údaje.</li>
-      <li>Nepoužíva sledovacie nástroje, reklamné identifikátory ani analytiku tretích strán.</li>
-      <li>Nezdieľa žiadne údaje s tretími stranami na marketingové účely.</li>
-      <li>Nevyžaduje vytvorenie účtu ani prihlásenie.</li>
+      <li>Nepoužíva sledovacie nástroje, reklamné identifikátory ani analytiku na reklamu.</li>
+      <li>Nezdieľa údaje s tretími stranami na marketingové účely.</li>
+      <li>Nevyžaduje účet na prehliadanie mapy a zoznamu revírov.</li>
     </ul>
 
-    <h2>Dáta tretích strán zobrazené v aplikácii</h2>
-    <p>Aplikácia zobrazuje mapové podklady od spoločnosti Apple (Apple Maps/MapKit), na ktoré sa vzťahujú <a href="https://www.apple.com/legal/privacy/">zásady ochrany súkromia spoločnosti Apple</a>.</p>
+    <h2>Tretie strany (spracovatelia)</h2>
+    <ul>
+      <li><strong>Apple</strong> – App Store, CloudKit, WeatherKit, MapKit, Sign in with Apple.</li>
+      <li><strong>Google</strong> – Firebase Authentication a Sign in with Google, ak si tento spôsob zvolíte.</li>
+    </ul>
+    <p>Vzťahujú sa na ne aj ich vlastné <a href="https://www.apple.com/legal/privacy/">zásady ochrany súkromia spoločnosti Apple</a> a <a href="https://policies.google.com/privacy">zásady ochrany súkromia Google</a>.</p>
 
     <h2>Vaše práva</h2>
-    <p>Keďže aplikácia neukladá vaše osobné údaje na žiadnom serveri, niet čo vymazať na diaľku – stačí v nastaveniach zariadenia odobrať povolenie polohy, alebo aplikáciu odinštalovať, čím sa odstránia aj lokálne uložené obľúbené položky.</p>
+    <p>Úlovok alebo tip, ktorý ste vytvorili, môžete v aplikácii zmazať, ak ste prihlásení rovnakým iCloud účtom zariadenia. Obľúbené odznačíte v aplikácii. Odhlásenie odstráni reláciu v aplikácii; odinštalovanie odstráni lokálne údaje na zariadení.</p>
+    <p>Ak chcete vymazať účet (Firebase) alebo verejný profil v CloudKit, napíšte na <strong>alexander.somogyi@gmail.com</strong>. Žiadosť spracujeme v primeranej lehote.</p>
 
     <h2>Kontakt</h2>
-    <p>V prípade otázok týkajúcich sa ochrany súkromia nás kontaktujte na: <strong>alexander.somogyi@gmail.com</strong></p>
+    <p>Otázky k ochrane súkromia: <strong>alexander.somogyi@gmail.com</strong></p>
   </div>
 
   <footer>© 2026 Rybárske revíry</footer>
